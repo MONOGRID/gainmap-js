@@ -3,10 +3,10 @@ import {
   UnsignedByteType
 } from 'three'
 
-import { getDataTexture } from '../core/get-data-texture'
-import { QuadRenderer } from '../core/QuadRenderer'
-import { GainMapEncoderMaterial } from './materials/GainMapEncoderMaterial'
-import { EncodingParametersBase } from './types'
+import { getDataTexture } from '../core/get-data-texture.js'
+import { QuadRenderer } from '../core/QuadRenderer.js'
+import { GainMapEncoderMaterial } from './materials/GainMapEncoderMaterial.js'
+import { EncodingParametersBase } from './types.js'
 /**
  *
  * @param params

@@ -1,7 +1,7 @@
 import { type DataTexture, type DataTextureLoaderTexData, ToneMapping, WebGLRenderer } from 'three'
 
-import { QuadRendererTextureOptions } from '../decode'
-import { WorkerInterfaceImplementation } from '../worker-types'
+import { QuadRendererTextureOptions } from '../decode.js'
+import { WorkerInterfaceImplementation } from '../worker-types.js'
 
 /**
  * Parameters used by content Creators in order to create a GainMap

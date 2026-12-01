@@ -32,7 +32,7 @@ import {
   WebGPURenderer
 } from 'three/webgpu'
 
-import { QuadRendererTextureOptions } from '../../../core/types'
+import { QuadRendererTextureOptions } from '../../../core/types.js'
 /**
  * Utility Type that translates `three` texture types to their TypedArray counterparts.
  *

@@ -10,10 +10,10 @@ import {
   Vector3
 } from 'three/webgpu'
 
-import { type GainMapMetadata } from '../../../core/types'
-import { RenderTargetNode } from '../../../core/webgpu/RenderTargetNode'
-import { type GainmapEncodingParameters } from '../../types'
-import { SDRRenditionNode } from './SDRRenditionNode'
+import { type GainMapMetadata } from '../../../core/types.js'
+import { RenderTargetNode } from '../../../core/webgpu/RenderTargetNode.js'
+import { type GainmapEncodingParameters } from '../../types.js'
+import { SDRRenditionNode } from './SDRRenditionNode.js'
 
 // maxContentBoost must be > 1, a gain map can't encode an empty boost range
 const MIN_MAX_CONTENT_BOOST = 1.0001

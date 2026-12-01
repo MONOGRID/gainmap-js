@@ -1,8 +1,8 @@
-import { getDataTexture } from '../core/get-data-texture'
-import { GainMapMetadata } from '../core/types'
-import { getGainMap } from './get-gainmap'
-import { getSDRRendition } from './get-sdr-rendition'
-import { EncodingParametersBase } from './types'
+import { getDataTexture } from '../core/get-data-texture.js'
+import { GainMapMetadata } from '../core/types.js'
+import { getGainMap } from './get-gainmap.js'
+import { getSDRRendition } from './get-sdr-rendition.js'
+import { EncodingParametersBase } from './types.js'
 
 /**
  * Encodes a Gainmap starting from an HDR file.

@@ -4,10 +4,10 @@ import {
   type WebGLRenderer
 } from 'three'
 
-import { QuadRenderer } from '../../../core/QuadRenderer'
-import { type GainMapMetadata } from '../../../core/types'
-import { LoaderBaseShared } from '../../shared'
-import { GainMapDecoderMaterial } from '../materials/GainMapDecoderMaterial'
+import { QuadRenderer } from '../../../core/QuadRenderer.js'
+import { type GainMapMetadata } from '../../../core/types.js'
+import { LoaderBaseShared } from '../../shared/index.js'
+import { GainMapDecoderMaterial } from '../materials/GainMapDecoderMaterial.js'
 
 /**
  * Base class for WebGL loaders

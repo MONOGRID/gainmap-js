@@ -1,6 +1,6 @@
 import { Texture } from 'three'
 
-import { GainMapMetadata, QuadRendererTextureOptions, TextureImageFormat } from '../../core'
+import { GainMapMetadata, QuadRendererTextureOptions, TextureImageFormat } from '../../core/index.js'
 
 /**
  * Parameters related to the display used for decoding

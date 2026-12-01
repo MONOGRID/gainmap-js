@@ -3,12 +3,12 @@
  * Based on libultrahdr jpegr.cpp implementation
  */
 
-import { encodeISOGainMapMetadata, ISO_NAMESPACE, ISO_VERSION_ONLY } from '../core/iso-gainmap-metadata'
-import { GainMapMetadataExtended } from '../core/types'
-import { type CompressedImage } from '../encode/types'
-import { MARKER_PREFIX, MARKERS, XMP_NAMESPACE } from './jpeg-markers'
-import { calculateMpfSize, generateMpf } from './mpf-generator'
-import { generateXmpForPrimaryImage, generateXmpForSecondaryImage } from './xmp-generator'
+import { encodeISOGainMapMetadata, ISO_NAMESPACE, ISO_VERSION_ONLY } from '../core/iso-gainmap-metadata.js'
+import { GainMapMetadataExtended } from '../core/types.js'
+import { type CompressedImage } from '../encode/types.js'
+import { MARKER_PREFIX, MARKERS, XMP_NAMESPACE } from './jpeg-markers.js'
+import { calculateMpfSize, generateMpf } from './mpf-generator.js'
+import { generateXmpForPrimaryImage, generateXmpForSecondaryImage } from './xmp-generator.js'
 
 /**
  * Options for assembling a JPEG with gain map

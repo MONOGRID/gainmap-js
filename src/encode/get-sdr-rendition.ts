@@ -6,9 +6,9 @@ import {
   WebGLRenderer
 } from 'three'
 
-import { QuadRenderer } from '../core/QuadRenderer'
-import { QuadRendererTextureOptions } from '../decode'
-import { SDRMaterial } from './materials/SDRMaterial'
+import { QuadRenderer } from '../core/QuadRenderer.js'
+import { QuadRendererTextureOptions } from '../decode.js'
+import { SDRMaterial } from './materials/SDRMaterial.js'
 
 /**
  * Renders an SDR Representation of an HDR Image

@@ -3,7 +3,7 @@
  * Based on libultrahdr jpegrutils.cpp implementation
  */
 
-import { type GainMapMetadataExtended } from '../core/types'
+import { type GainMapMetadataExtended } from '../core/types.js'
 
 /**
  * Item semantic types

@@ -1,7 +1,7 @@
 import { NoBlending, ShaderMaterial, Texture, Vector3 } from 'three'
 
-import { GainMapMetadata } from '../../core/types' // needed for docs
-import { GainmapEncodingParameters } from '../types'
+import { GainMapMetadata } from '../../core/types.js' // needed for docs
+import { GainmapEncodingParameters } from '../types.js'
 
 const vertexShader = /* glsl */`
 varying vec2 vUv;

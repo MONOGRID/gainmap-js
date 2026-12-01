@@ -4,8 +4,8 @@ import {
   SRGBColorSpace
 } from 'three'
 
-import { Constructor, QuadRendererTextureOptions } from '../../core'
-import { DecodeParametersWithRenderer } from './types'
+import { Constructor, QuadRendererTextureOptions } from '../../core/index.js'
+import { DecodeParametersWithRenderer } from './types.js'
 
 /**
  * Configuration for decode function

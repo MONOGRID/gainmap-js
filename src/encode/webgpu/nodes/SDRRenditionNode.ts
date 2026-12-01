@@ -13,7 +13,7 @@ import {
   UnsignedByteType
 } from 'three/webgpu'
 
-import { RenderTargetNode } from '../../../core/webgpu/RenderTargetNode'
+import { RenderTargetNode } from '../../../core/webgpu/RenderTargetNode.js'
 
 /**
  * HDR input of the encoder: a texture or any TSL node returning a linear HDR color (vec3 or vec4)

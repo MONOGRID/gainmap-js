@@ -14,8 +14,8 @@ import {
   type WebGPURenderer
 } from 'three/webgpu'
 
-import { type GainMapMetadata } from '../../../core/types'
-import { RenderTargetNode } from '../../../core/webgpu/RenderTargetNode'
+import { type GainMapMetadata } from '../../../core/types.js'
+import { RenderTargetNode } from '../../../core/webgpu/RenderTargetNode.js'
 
 // max half float value
 const HALF_FLOAT_MAX = 65504

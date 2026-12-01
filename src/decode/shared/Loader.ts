@@ -6,9 +6,9 @@ import {
   Texture
 } from 'three'
 
-import { type GainMapMetadata, QuadRendererTextureOptions } from '../../core/types'
-import { DecodeParameters } from './types'
-import { createTextures, processImages } from './utils/create-textures'
+import { type GainMapMetadata, QuadRendererTextureOptions } from '../../core/types.js'
+import { DecodeParameters } from './types.js'
+import { createTextures, processImages } from './utils/create-textures.js'
 
 /**
  * Configuration for the loader base class

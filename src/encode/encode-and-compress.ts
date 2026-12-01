@@ -1,6 +1,6 @@
-import { compress } from './compress'
-import { encode } from './encode'
-import { CompressedImage, EncodingParametersWithCompression } from './types'
+import { compress } from './compress.js'
+import { encode } from './encode.js'
+import { CompressedImage, EncodingParametersWithCompression } from './types.js'
 
 /**
  * Encodes a Gainmap starting from an HDR file into compressed file formats (`image/jpeg`, `image/webp` or `image/png`).

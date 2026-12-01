@@ -10,7 +10,7 @@ import {
   UVMapping
 } from 'three'
 
-import { getHTMLImageFromBlob } from './get-html-image-from-blob'
+import { getHTMLImageFromBlob } from './get-html-image-from-blob.js'
 
 /**
  * Decodes the SDR and (optional) gain map JPEG buffers into images

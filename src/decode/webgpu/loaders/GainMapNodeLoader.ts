@@ -1,6 +1,6 @@
-import { GainMapMetadata } from '../../../core/types'
-import { GainMapNode } from '../nodes/GainMapNode'
-import { LoaderBaseNode } from './LoaderBaseNode'
+import { GainMapMetadata } from '../../../core/types.js'
+import { GainMapNode } from '../nodes/GainMapNode.js'
+import { LoaderBaseNode } from './LoaderBaseNode.js'
 
 /**
  * A Three.js Loader for the gain map format stored as separate files (sdr image, gain map image, metadata json),

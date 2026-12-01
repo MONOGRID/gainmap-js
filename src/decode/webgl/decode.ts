@@ -3,9 +3,9 @@ import {
   WebGLRenderer
 } from 'three'
 
-import { QuadRenderer } from '../../core/QuadRenderer'
-import { createDecodeFunction, DecodeParametersWithRenderer } from '../shared'
-import { GainMapDecoderMaterial } from './materials/GainMapDecoderMaterial'
+import { QuadRenderer } from '../../core/QuadRenderer.js'
+import { createDecodeFunction, DecodeParametersWithRenderer } from '../shared/index.js'
+import { GainMapDecoderMaterial } from './materials/GainMapDecoderMaterial.js'
 
 const decodeImpl = createDecodeFunction({
   renderer: WebGLRenderer,

@@ -34,7 +34,7 @@ import {
   WebGLRenderTarget
 } from 'three'
 
-import { QuadRendererTextureOptions, TextureImageFormat } from './types'
+import { QuadRendererTextureOptions, TextureImageFormat } from './types.js'
 /**
  * Utility Type that translates `three` texture types to their TypedArray counterparts.
  *

@@ -24,9 +24,9 @@ import {
   WebGLRenderTarget
 } from 'three'
 
-import { getDataTexture } from '../core/get-data-texture'
-import { QuadRenderer } from '../core/QuadRenderer'
-import { TextureImageFormat } from '../core/types'
+import { getDataTexture } from '../core/get-data-texture.js'
+import { QuadRenderer } from '../core/QuadRenderer.js'
+import { TextureImageFormat } from '../core/types.js'
 const vertexShader = /* glsl */`
 varying vec2 vUv;
 void main() {

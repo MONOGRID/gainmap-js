@@ -3,11 +3,11 @@ import {
   HalfFloatType
 } from 'three'
 
-import { QuadRenderer } from '../../../core/QuadRenderer'
-import { GainMapMetadata } from '../../../core/types'
-import { extractGainmapFromJPEG, GainMapNotFoundError, XMPMetadataNotFoundError } from '../../shared'
-import { GainMapDecoderMaterial } from '../materials/GainMapDecoderMaterial'
-import { LoaderBaseWebGL } from './LoaderBaseWebGL'
+import { QuadRenderer } from '../../../core/QuadRenderer.js'
+import { GainMapMetadata } from '../../../core/types.js'
+import { extractGainmapFromJPEG, GainMapNotFoundError, XMPMetadataNotFoundError } from '../../shared/index.js'
+import { GainMapDecoderMaterial } from '../materials/GainMapDecoderMaterial.js'
+import { LoaderBaseWebGL } from './LoaderBaseWebGL.js'
 
 /**
  * A Three.js Loader for a JPEG with embedded gainmap metadata.
