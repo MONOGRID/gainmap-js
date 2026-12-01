@@ -14,9 +14,9 @@ import {
   type WebGPURenderer
 } from 'three/webgpu'
 
-import { getDataTexture } from '../../core/get-data-texture'
-import { type HDRInput } from './nodes/SDRRenditionNode'
-import { readRenderTargetPixels } from './read-render-target-pixels'
+import { getDataTexture } from '../../core/get-data-texture.js'
+import { type HDRInput } from './nodes/SDRRenditionNode.js'
+import { readRenderTargetPixels } from './read-render-target-pixels.js'
 
 // max half float value
 const HALF_FLOAT_MAX = 65504

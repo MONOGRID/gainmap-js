@@ -1,4 +1,4 @@
-import { CompressedImage, type CompressParameters } from './encode/types'
+import { CompressedImage, type CompressParameters } from './encode/types.js'
 
 export type WorkerInterface = {
   compress: {

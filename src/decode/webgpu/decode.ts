@@ -3,10 +3,10 @@ import {
   WebGPURenderer
 } from 'three/webgpu'
 
-import { createDecodeFunction, DecodeParametersWithRenderer } from '../shared'
-import { warnDeprecated } from '../shared/utils/warn-deprecated'
-import { QuadRenderer } from './core/QuadRenderer'
-import { GainMapDecoderMaterial } from './materials/GainMapDecoderMaterial'
+import { createDecodeFunction, DecodeParametersWithRenderer } from '../shared/index.js'
+import { warnDeprecated } from '../shared/utils/warn-deprecated.js'
+import { QuadRenderer } from './core/QuadRenderer.js'
+import { GainMapDecoderMaterial } from './materials/GainMapDecoderMaterial.js'
 
 const decodeImpl = createDecodeFunction({
   renderer: WebGPURenderer,

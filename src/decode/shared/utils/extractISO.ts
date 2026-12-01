@@ -1,5 +1,5 @@
-import { decodeISOGainMapMetadata, ISO_NAMESPACE } from '../../../core/iso-gainmap-metadata'
-import { GainMapMetadata } from '../../../core/types'
+import { decodeISOGainMapMetadata, ISO_NAMESPACE } from '../../../core/iso-gainmap-metadata.js'
+import { GainMapMetadata } from '../../../core/types.js'
 
 const ISO_SIGNATURE = Array.from(ISO_NAMESPACE, c => c.charCodeAt(0))
 

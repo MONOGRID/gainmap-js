@@ -1,6 +1,6 @@
-import { GainMapMetadata, GainMapMetadataExtended } from '../core/types'
-import { type CompressedImage } from '../encode/types'
-import { assembleJpegWithGainMap } from './jpeg-assembler'
+import { GainMapMetadata, GainMapMetadataExtended } from '../core/types.js'
+import { type CompressedImage } from '../encode/types.js'
+import { assembleJpegWithGainMap } from './jpeg-assembler.js'
 
 /**
  * Encapsulates a Gainmap into a single JPEG file (aka: JPEG-R) with the base map

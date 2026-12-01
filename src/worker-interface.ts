@@ -1,9 +1,9 @@
 // @ts-expect-error untyped lib
 import PromiseWorker from 'promise-worker-transferable'
 
-import { type PromiseWorkerType, type WorkerInterface, type WorkerInterfaceImplementation } from './worker-types'
+import { type PromiseWorkerType, type WorkerInterface, type WorkerInterfaceImplementation } from './worker-types.js'
 
-export * from './worker-types'
+export * from './worker-types.js'
 /**
  * Wraps a Regular worker into a `PromiseWorker`
  *

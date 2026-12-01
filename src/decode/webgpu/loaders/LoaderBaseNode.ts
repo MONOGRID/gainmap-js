@@ -1,8 +1,8 @@
 import { FileLoader, Loader } from 'three/webgpu'
 
-import { type GainMapMetadata } from '../../../core/types'
-import { createTextures, processImages } from '../../shared'
-import { GainMapNode } from '../nodes/GainMapNode'
+import { type GainMapMetadata } from '../../../core/types.js'
+import { createTextures, processImages } from '../../shared/index.js'
+import { GainMapNode } from '../nodes/GainMapNode.js'
 
 /**
  * Base class for loaders returning a {@link GainMapNode}

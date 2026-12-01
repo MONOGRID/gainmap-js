@@ -1,7 +1,7 @@
-import { GainMapMetadata } from '../../../core/types'
-import { extractGainmapFromJPEG, GainMapNotFoundError, XMPMetadataNotFoundError } from '../../shared'
-import { GainMapNode } from '../nodes/GainMapNode'
-import { LoaderBaseNode } from './LoaderBaseNode'
+import { GainMapMetadata } from '../../../core/types.js'
+import { extractGainmapFromJPEG, GainMapNotFoundError, XMPMetadataNotFoundError } from '../../shared/index.js'
+import { GainMapNode } from '../nodes/GainMapNode.js'
+import { LoaderBaseNode } from './LoaderBaseNode.js'
 
 /**
  * A Three.js Loader for a JPEG with embedded gain map metadata,

@@ -1,16 +1,16 @@
 import { vec4 } from 'three/tsl'
 import { type DataTextureLoaderTexData, Texture, type WebGPURenderer } from 'three/webgpu'
 
-import { getDataTexture } from '../../core/get-data-texture'
-import { type GainMapMetadata } from '../../core/types'
-import { GainMapNode } from '../../decode/webgpu/nodes/GainMapNode'
-import { type WorkerInterfaceImplementation } from '../../worker-types'
-import { compress } from '../compress'
-import { type CompressedImage, type CompressOptions, type GainmapEncodingParameters } from '../types'
-import { findTextureMinMax } from './find-texture-min-max'
-import { GainMapEncoderNode } from './nodes/GainMapEncoderNode'
-import { type HDRInput, SDRRenditionNode, type SDRRenditionNodeOptions } from './nodes/SDRRenditionNode'
-import { readRenderTargetPixels } from './read-render-target-pixels'
+import { getDataTexture } from '../../core/get-data-texture.js'
+import { type GainMapMetadata } from '../../core/types.js'
+import { GainMapNode } from '../../decode/webgpu/nodes/GainMapNode.js'
+import { type WorkerInterfaceImplementation } from '../../worker-types.js'
+import { compress } from '../compress.js'
+import { type CompressedImage, type CompressOptions, type GainmapEncodingParameters } from '../types.js'
+import { findTextureMinMax } from './find-texture-min-max.js'
+import { GainMapEncoderNode } from './nodes/GainMapEncoderNode.js'
+import { type HDRInput, SDRRenditionNode, type SDRRenditionNodeOptions } from './nodes/SDRRenditionNode.js'
+import { readRenderTargetPixels } from './read-render-target-pixels.js'
 
 // maxContentBoost must be > 1, a gain map can't encode an empty boost range
 const MIN_MAX_CONTENT_BOOST = 1.0001

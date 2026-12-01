@@ -1,8 +1,8 @@
-import { GainMapNotFoundError } from './errors/GainMapNotFoundError'
-import { XMPMetadataNotFoundError } from './errors/XMPMetadataNotFoundError'
-import { extractISO } from './utils/extractISO'
-import { extractXMP } from './utils/extractXMP'
-import { MPFExtractor } from './utils/MPFExtractor'
+import { GainMapNotFoundError } from './errors/GainMapNotFoundError.js'
+import { XMPMetadataNotFoundError } from './errors/XMPMetadataNotFoundError.js'
+import { extractISO } from './utils/extractISO.js'
+import { extractXMP } from './utils/extractXMP.js'
+import { MPFExtractor } from './utils/MPFExtractor.js'
 /**
  * Extracts gain map metadata and the gain map recovery image
  * from a single JPEG file.

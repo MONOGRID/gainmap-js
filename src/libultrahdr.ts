@@ -1,2 +1,2 @@
 // Pure JavaScript implementation
-export * from './libultrahdr/encode-jpeg-metadata'
+export * from './libultrahdr/encode-jpeg-metadata.js'

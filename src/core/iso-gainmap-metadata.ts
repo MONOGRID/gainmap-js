@@ -11,7 +11,7 @@
  * Fractions are written as numerator + denominator, or numerator only when the common denominator flag is set.
  */
 
-import { type GainMapMetadata } from './types'
+import { type GainMapMetadata } from './types.js'
 
 /**
  * Namespace identifying an ISO 21496-1 APP2 segment (null terminated)

@@ -3,10 +3,10 @@ import {
   HalfFloatType
 } from 'three'
 
-import { QuadRenderer } from '../../../core/QuadRenderer'
-import { GainMapMetadata } from '../../../core/types'
-import { GainMapDecoderMaterial } from '../materials/GainMapDecoderMaterial'
-import { LoaderBaseWebGL } from './LoaderBaseWebGL'
+import { QuadRenderer } from '../../../core/QuadRenderer.js'
+import { GainMapMetadata } from '../../../core/types.js'
+import { GainMapDecoderMaterial } from '../materials/GainMapDecoderMaterial.js'
+import { LoaderBaseWebGL } from './LoaderBaseWebGL.js'
 /**
  * A Three.js Loader for the gain map format.
  *

@@ -1,8 +1,8 @@
 import { texture, uniform, vec3 } from 'three/tsl'
 import { MeshBasicNodeMaterial, NoBlending, Texture, TextureNode, UniformNode, Vector3 } from 'three/webgpu'
 
-import { GainMapMetadata } from '../../../core/types'
-import { type GainmapDecodingParameters } from '../../shared'
+import { GainMapMetadata } from '../../../core/types.js'
+import { type GainmapDecodingParameters } from '../../shared/index.js'
 
 // min half float value
 const HALF_FLOAT_MIN = vec3(-65504, -65504, -65504)
