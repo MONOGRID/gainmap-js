@@ -1,3 +1,10 @@
+## [3.7.4](https://github.com/MONOGRID/gainmap-js/compare/v3.7.3...v3.7.4) (2026-12-01)
+
+
+### Bug Fixes
+
+* **types:** add .js extensions to relative imports for nodenext ([#92](https://github.com/MONOGRID/gainmap-js/issues/92)) ([dcc4e3a](https://github.com/MONOGRID/gainmap-js/commit/dcc4e3a28248e649c4d342c9167640e681ee5586)), closes [#91](https://github.com/MONOGRID/gainmap-js/issues/91)
+
 ## [3.7.3](https://github.com/MONOGRID/gainmap-js/compare/v3.7.2...v3.7.3) (2026-11-05)
 
 
