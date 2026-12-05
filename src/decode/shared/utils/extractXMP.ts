@@ -30,6 +30,9 @@ export const extractXMP = (input: Uint8Array): GainMapMetadata | undefined => {
 
   while (start !== -1) {
     const end = str.indexOf('x:xmpmeta>', start)
+    // No closing tag after this point: there is no more parseable block, and
+    // advancing with indexOf(..., -1) would clamp to 0 and loop forever.
+    if (end === -1) break
     const xmpBlock = str.slice(start, end + 10)
 
     try {

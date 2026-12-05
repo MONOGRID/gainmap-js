@@ -32,3 +32,17 @@ for (const testFile of matrix) {
     expect(JSON.stringify(result)).toMatchSnapshot()
   })
 }
+
+test('returns on an unterminated x:xmpmeta tag instead of looping forever', async ({ page }) => {
+  await page.goto('/tests/testbed.html', { waitUntil: 'networkidle' })
+
+  const script = page.getByTestId('script')
+  await expect(script).toBeAttached()
+
+  // An opening tag with no matching "x:xmpmeta>" closing tag. Before the fix the
+  // scan never advanced and extractXMP never returned, hanging this evaluate call.
+  const bytes = Array.from(new TextEncoder().encode('<x:xmpmeta'))
+  const result = await page.evaluate(extractXMPInBrowser, bytes)
+
+  expect(result).toBeUndefined()
+})
