@@ -1,3 +1,10 @@
+## [3.7.5](https://github.com/MONOGRID/gainmap-js/compare/v3.7.4...v3.7.5) (2026-12-09)
+
+
+### Bug Fixes
+
+* **decode:** stop extractXMP looping forever on an unterminated XMP tag ([29b7759](https://github.com/MONOGRID/gainmap-js/commit/29b7759ec39cc1b1a00e992f858614005bc73ee0))
+
 ## [3.7.4](https://github.com/MONOGRID/gainmap-js/compare/v3.7.3...v3.7.4) (2026-12-01)
 
 
